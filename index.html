@@ -11,7 +11,15 @@
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/style.css">
 <script>document.documentElement.classList.add('js');</script>
-<!-- MailerLite: paste your MailerLite "Universal" JavaScript snippet here (MailerLite > Integrations > JavaScript snippet). The newsletter sign-up buttons need it to open the popup. -->
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2849133');
+</script>
+<!-- End MailerLite Universal -->
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -27,7 +35,7 @@
 <a href="#our-plan">Our plan</a>
 <a href="#network">Network</a>
 <a href="#about">About</a>
-<a class="btn btn-primary ml-onclick-form" href="#join" onclick="if (window.ml) { ml('show', '9FCAqc', true); return false; }">Join us</a>
+<a class="btn btn-primary ml-onclick-form" href="javascript:void(0)" role="button" onclick="ml('show', '9FCAqc', true)">Join us</a>
 </div>
 </nav>
 </header>
@@ -301,7 +309,7 @@
 <p class="join-kicker">For individuals</p>
 <h3>Join the movement</h3>
 <p>Sign up to stay in the loop and take part in the push for a new expert agency.</p>
-<a class="btn btn-accent" href="https://preview.mailerlite.io/preview/2849133/forms/206049758666557400?fresh=1" target="_blank" rel="noopener">Sign up<span class="visually-hidden"> to join the movement (opens in a new tab)</span></a>
+<a class="btn btn-accent ml-onclick-form" href="javascript:void(0)" role="button" onclick="ml('show', '9FCAqc', true)">Sign up<span class="visually-hidden"> to join the movement</span></a>
 </article>
 <article class="join-card">
 <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M10.8 7.2 6.3 15.8M13.2 7.2l4.5 8.6M7.5 18h9"/></svg>
